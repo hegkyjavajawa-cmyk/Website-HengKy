@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri foto saya</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 16px;
+        }
+
+        nav {
+            background: #162d50;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .container h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .photo {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .photo:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .photo img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .photo p {
+            text-align: center;
+            padding: 15px;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #162d50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>📸 Galeri HengKy</h1>
+        <p>Kumpulan foto waifu dan game </p>
+    </header>
+
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#tentang">Tentang</a>
+    </nav>
+
+    <section class="container" id="beranda">
+        <h2>Selamat Datang!</h2>
+        <p style="text-align:center;">
+            Selamat datang di website galeri foto saya.
+            Nikmati berbagai koleksi foto menarik di sini.
+        </p>
+    </section>
+
+    <section class="container" id="galeri">
+        <h2>Galeri Foto</h2>
+
+        <div class="gallery">
+
+            <div class="photo">
+                <img src="https://cdn.phototourl.com/anon/2026-12-04-f15e3281-c54b-47aa-abc5-d9820f9bb70c.png"
+                     alt="meme">
+                <p>Keindahan shader</p>
+            </div>
+
+            <div class="photo">
+                <img src="https://cdn.phototourl.com/anon/2026-12-04-d6636666-9e95-474e-941a-91cf3ea5446d.png"
+                     alt="meme2">
+                <p>Keindahan shader</p>
+            </div>
+
+            <div class="photo">
+                <img src="https://cdn.phototourl.com/anon/2026-12-04-a81aba57-282c-45b4-97a5-070f899a9fb0.png"
+                     alt="meme3">
+                <p>Keindahan shader</p>
+            </div>
+
+            <div class="photo">
+                <img src="https://cdn.phototourl.com/anon/2026-12-04-8e05212b-6d79-4d9b-b3c4-0d4f3c01548b.png"
+                     alt="meme4">
+                <p>Keindahan shader</p>
+            </div>
+
+            <div class="photo">
+                <img src="https://cdn.phototourl.com/anon/2026-12-04-8bc7f0fb-5bbf-476b-9be9-583200e75430.jpg"
+                     alt="gede">
+                <p>gede mantap</p>
+            </div>
+
+            <div class="photo">
+                <img src="https://cdn.phototourl.com/anon/2026-12-04-a577228a-05af-4a02-ab6f-b9ad2f46ba04.jpg"
+                     alt="gede bgt">
+                <p>enak bangat</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="container" id="tentang">
+        <h2>website HengKy</h2>
+        <p style="text-align:center;">
+            Website ini dibuat sebagai tempat untuk
+            menyimpan dan menampilkan berbagai koleksi foto waifu dan lain lain.
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Galeri Foto Saya | Dibuat dengan HTML & CSS</p>
+    </footer>
+
+</body>
+</html>
